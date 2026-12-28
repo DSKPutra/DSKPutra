@@ -2,7 +2,13 @@
 
 <a href="https://putratalks.vercel.app/"><img alt="PutraTalks — Dea Saka Kurnia Putra" src="https://raw.githubusercontent.com/DSKPutra/DSKPutra/main/assets/putratalks-banner.svg" width="100%"></a>
 
-<a href="https://putratalks.vercel.app/"><img alt="PutraTalks logo" src="https://raw.githubusercontent.com/DSKPutra/putratalks/main/assets/logo-p.jpeg" width="140"></a>
+<p align="center">
+<a href="https://putratalks.vercel.app/"><img alt="PutraTalks logo — personal branding Dea Saka Kurnia Putra" src="https://raw.githubusercontent.com/DSKPutra/putratalks/main/assets/logo-p.jpeg" height="110"></a>
+&nbsp;&nbsp;
+<a href="https://xyberxecurity.id/"><img alt="XyberXecurity logo — XX by CCI, emerald and gold" src="https://raw.githubusercontent.com/DSKPutra/DSKPutra/main/assets/xyberxecurity-logo.svg" height="110"></a>
+</p>
+
+<p align="center"><b>PutraTalks</b> · personal branding &nbsp;|&nbsp; <b>XyberXecurity</b> · XX by CCI</p>
 
 # Dea Saka Kurnia Putra
 
@@ -17,8 +23,9 @@ Co-Founder of **XyberXecurity** (cybersecurity) · Speaker at **120+ internation
 **Co-Founder & Wakil Sekretaris Jenderal (Wasekjen), ADIGSI**
 
 <a href="https://putratalks.vercel.app/"><img alt="PutraTalks" src="https://img.shields.io/badge/PutraTalks-Portfolio-064e3b?style=for-the-badge&logo=vercel&logoColor=white"></a>
-<a href="https://museskill.id"><img alt="MuseSkill.id" src="https://img.shields.io/badge/MuseSkill.id-Skill%20Library-0f766e?style=for-the-badge"></a>
-<a href="https://claudeskill.id"><img alt="ClaudeSkill.id" src="https://img.shields.io/badge/ClaudeSkill.id-Skill%20Library-134e4a?style=for-the-badge"></a>
+<a href="https://xyberxecurity.id/"><img alt="XyberXecurity — XX by CCI" src="https://img.shields.io/badge/XyberXecurity-XX%20by%20CCI-022c22?style=for-the-badge&labelColor=064e3b&color=facc15"></a>
+<a href="https://museskill-id.vercel.app/"><img alt="MuseSkill.id" src="https://img.shields.io/badge/MuseSkill.id-Skill%20Library-0f766e?style=for-the-badge"></a>
+<a href="https://claudeskill-id.vercel.app/"><img alt="ClaudeSkill.id" src="https://img.shields.io/badge/ClaudeSkill.id-Skill%20Library-134e4a?style=for-the-badge"></a>
 
 </div>
 
@@ -413,7 +420,8 @@ blockchain and AI to Indonesian audiences through PutraTalks and BelajarBlockcha
 | Project | What it is |
 |---|---|
 | [PutraTalks](https://putratalks.vercel.app/) | Portfolio, speaking, courses & certifications |
-| [MuseSkill.id](https://museskill.id) / [ClaudeSkill.id](https://claudeskill.id) | Curated AI agent skill library (3,399 skills) |
+| [XyberXecurity](https://xyberxecurity.id/) | XX by CCI — cybersecurity, emerald/gold design system |
+| [MuseSkill.id](https://museskill-id.vercel.app/) / [ClaudeSkill.id](https://claudeskill-id.vercel.app/) | Curated AI agent skill library (3,399 skills) |
 | [ARTEX contributions](https://github.com/BaaRai/ARTEX/pulls?q=is%3Apr+author%3ADSKPutra) | Defensive AI-security pull requests upstream |
 | BelajarBlockchain.com | Blockchain education for Indonesia |
 
