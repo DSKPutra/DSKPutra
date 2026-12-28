@@ -415,7 +415,13 @@ blockchain and AI to Indonesian audiences through PutraTalks and BelajarBlockcha
 
 ## GitHub
 
-![DSKPutra's GitHub stats](https://github-readme-stats.vercel.app/api?username=DSKPutra&show_icons=true&theme=dark&hide_border=true)
+<p align="center">
+<img alt="DSKPutra GitHub streak stats" src="https://streak-stats.demolab.com/?user=DSKPutra&theme=dark&hide_border=true">
+</p>
+
+<p align="center">
+<img alt="DSKPutra GitHub profile details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DSKPutra&theme=github_dark">
+</p>
 
 ---
 
