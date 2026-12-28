@@ -96,49 +96,49 @@ blockchain and AI to Indonesian audiences through PutraTalks and BelajarBlockcha
 
 **2025 · 2**
 
-- Certified Ransomware Protection Officer (CRPO) — *ICTTF*
-- Certified SME Cyber Security Officer (CSCSO) — *ICTTF*
+- Certified Ransomware Protection Officer (CRPO) — <img alt="ICTTF" src="https://www.google.com/s2/favicons?domain=icttf.org&sz=32" width="16" height="16"> *ICTTF*
+- Certified SME Cyber Security Officer (CSCSO) — <img alt="ICTTF" src="https://www.google.com/s2/favicons?domain=icttf.org&sz=32" width="16" height="16"> *ICTTF*
 
 **2024 · 3**
 
-- Business Intelligence Foundation Professional Certification (BIFPC) — *Certiprof*
-- Business Model Canvas Essentials Professional Certification (BMCEPC) — *Certiprof*
-- Cybersecurity Awareness Professional Certification (CAPC) — *Certiprof*
+- Business Intelligence Foundation Professional Certification (BIFPC) — <img alt="CertiProf" src="https://www.google.com/s2/favicons?domain=certiprof.com&sz=32" width="16" height="16"> *Certiprof*
+- Business Model Canvas Essentials Professional Certification (BMCEPC) — <img alt="CertiProf" src="https://www.google.com/s2/favicons?domain=certiprof.com&sz=32" width="16" height="16"> *Certiprof*
+- Cybersecurity Awareness Professional Certification (CAPC) — <img alt="CertiProf" src="https://www.google.com/s2/favicons?domain=certiprof.com&sz=32" width="16" height="16"> *Certiprof*
 
 **2023 · 12**
 
-- Content Marketing Certified — *Hubspot Academy*
-- Email Marketing Certified — *Hubspot Academy*
-- Inbound Marketing Certified — *Hubspot Academy*
-- SEO II Certified — *Hubspot Academy*
-- Social Media Certified — *Hubspot Academy*
-- Certified AppSec Practitioner (CAP) — *The SecOps Group*
-- Lean Six Sigma White Belt Professional Certification (LSSWBPC) — *Certiprof*
-- Digital Marketing Professional Certificate (DMPC) — *Certiprof*
-- Digital Marketing Certified — *Hubspot Academy*
-- Inbound Marketing Optimization Certified — *Hubspot Academy*
-- SEO Certified — *Hubspot Academy*
-- Sales Enablement Certified — *Hubspot Academy*
+- Content Marketing Certified — <img alt="HubSpot" src="https://www.google.com/s2/favicons?domain=hubspot.com&sz=32" width="16" height="16"> *Hubspot Academy*
+- Email Marketing Certified — <img alt="HubSpot" src="https://www.google.com/s2/favicons?domain=hubspot.com&sz=32" width="16" height="16"> *Hubspot Academy*
+- Inbound Marketing Certified — <img alt="HubSpot" src="https://www.google.com/s2/favicons?domain=hubspot.com&sz=32" width="16" height="16"> *Hubspot Academy*
+- SEO II Certified — <img alt="HubSpot" src="https://www.google.com/s2/favicons?domain=hubspot.com&sz=32" width="16" height="16"> *Hubspot Academy*
+- Social Media Certified — <img alt="HubSpot" src="https://www.google.com/s2/favicons?domain=hubspot.com&sz=32" width="16" height="16"> *Hubspot Academy*
+- Certified AppSec Practitioner (CAP) — <img alt="SecOps" src="https://www.google.com/s2/favicons?domain=thesecopsgroup.com&sz=32" width="16" height="16"> *The SecOps Group*
+- Lean Six Sigma White Belt Professional Certification (LSSWBPC) — <img alt="CertiProf" src="https://www.google.com/s2/favicons?domain=certiprof.com&sz=32" width="16" height="16"> *Certiprof*
+- Digital Marketing Professional Certificate (DMPC) — <img alt="CertiProf" src="https://www.google.com/s2/favicons?domain=certiprof.com&sz=32" width="16" height="16"> *Certiprof*
+- Digital Marketing Certified — <img alt="HubSpot" src="https://www.google.com/s2/favicons?domain=hubspot.com&sz=32" width="16" height="16"> *Hubspot Academy*
+- Inbound Marketing Optimization Certified — <img alt="HubSpot" src="https://www.google.com/s2/favicons?domain=hubspot.com&sz=32" width="16" height="16"> *Hubspot Academy*
+- SEO Certified — <img alt="HubSpot" src="https://www.google.com/s2/favicons?domain=hubspot.com&sz=32" width="16" height="16"> *Hubspot Academy*
+- Sales Enablement Certified — <img alt="HubSpot" src="https://www.google.com/s2/favicons?domain=hubspot.com&sz=32" width="16" height="16"> *Hubspot Academy*
 
 **2022 · 4**
 
-- Certified Blockchain Practitioner (CBP) — *The SecOps Group*
-- Digital Advertising Certified — *Hubspot Academy*
-- Frictionless Sales Certified — *Hubspot Academy*
-- Sales Management Certification — *Hubspot Academy*
+- Certified Blockchain Practitioner (CBP) — <img alt="SecOps" src="https://www.google.com/s2/favicons?domain=thesecopsgroup.com&sz=32" width="16" height="16"> *The SecOps Group*
+- Digital Advertising Certified — <img alt="HubSpot" src="https://www.google.com/s2/favicons?domain=hubspot.com&sz=32" width="16" height="16"> *Hubspot Academy*
+- Frictionless Sales Certified — <img alt="HubSpot" src="https://www.google.com/s2/favicons?domain=hubspot.com&sz=32" width="16" height="16"> *Hubspot Academy*
+- Sales Management Certification — <img alt="HubSpot" src="https://www.google.com/s2/favicons?domain=hubspot.com&sz=32" width="16" height="16"> *Hubspot Academy*
 
 **2021 · 10**
 
-- Certified Insurance Industry Fundamentals™ (CIIF™) — *SkillFront*
-- Certified Associate in Scrum Fundamentals™ (CASF™) — *SkillFront*
-- ISO 9001 Quality Management Systems Associate™ (QMSA™) — *SkillFront*
-- ISO/IEC 20000 IT Service Management Associate™ (ISO/IEC 20000 ITSMA™) — *SkillFront*
-- ISO/IEC 27001 Information Security Associate™ (ISA™) — *SkillFront*
-- Lean Foundations Professional Certification™ (LFPC™) — *SkillFront*
-- Foundations Of Business And Entrepreneurship™ (FOBE) — *SkillFront*
-- Cyber Security Foundation Professional Certificate - CSFPC™ — *SkillFront*
-- Remote Work and Virtual Collaboration Professional Certificate - RWVCPC™ — *SkillFront*
-- Scrum Foundation Professional Certificate - SFPC™ — *SkillFront*
+- Certified Insurance Industry Fundamentals™ (CIIF™) — <img alt="SkillFront" src="https://www.google.com/s2/favicons?domain=skillfront.com&sz=32" width="16" height="16"> *SkillFront*
+- Certified Associate in Scrum Fundamentals™ (CASF™) — <img alt="SkillFront" src="https://www.google.com/s2/favicons?domain=skillfront.com&sz=32" width="16" height="16"> *SkillFront*
+- ISO 9001 Quality Management Systems Associate™ (QMSA™) — <img alt="SkillFront" src="https://www.google.com/s2/favicons?domain=skillfront.com&sz=32" width="16" height="16"> *SkillFront*
+- ISO/IEC 20000 IT Service Management Associate™ (ISO/IEC 20000 ITSMA™) — <img alt="SkillFront" src="https://www.google.com/s2/favicons?domain=skillfront.com&sz=32" width="16" height="16"> *SkillFront*
+- ISO/IEC 27001 Information Security Associate™ (ISA™) — <img alt="SkillFront" src="https://www.google.com/s2/favicons?domain=skillfront.com&sz=32" width="16" height="16"> *SkillFront*
+- Lean Foundations Professional Certification™ (LFPC™) — <img alt="SkillFront" src="https://www.google.com/s2/favicons?domain=skillfront.com&sz=32" width="16" height="16"> *SkillFront*
+- Foundations Of Business And Entrepreneurship™ (FOBE) — <img alt="SkillFront" src="https://www.google.com/s2/favicons?domain=skillfront.com&sz=32" width="16" height="16"> *SkillFront*
+- Cyber Security Foundation Professional Certificate - CSFPC™ — <img alt="SkillFront" src="https://www.google.com/s2/favicons?domain=skillfront.com&sz=32" width="16" height="16"> *SkillFront*
+- Remote Work and Virtual Collaboration Professional Certificate - RWVCPC™ — <img alt="SkillFront" src="https://www.google.com/s2/favicons?domain=skillfront.com&sz=32" width="16" height="16"> *SkillFront*
+- Scrum Foundation Professional Certificate - SFPC™ — <img alt="SkillFront" src="https://www.google.com/s2/favicons?domain=skillfront.com&sz=32" width="16" height="16"> *SkillFront*
 
 </details>
 
