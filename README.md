@@ -12,9 +12,9 @@ Co-Founder of **XyberXecurity** (cybersecurity) · Speaker at **120+ internation
 **Wakil Ketua Komite Tetap Keamanan Siber & Infrastruktur Kritis, KADIN Indonesia** ·
 **Co-Founder & Wakil Sekretaris Jenderal (Wasekjen), ADIGSI**
 
-[![PutraTalks](https://img.shields.io/badge/PutraTalks-Portfolio-064e3b?style=for-the-badge&logo=vercel&logoColor=white)](https://putratalks.vercel.app/)
-[![MuseSkill.id](https://img.shields.io/badge/MuseSkill.id-Skill%20Library-0f766e?style=for-the-badge)](https://museskill.id)
-[![ClaudeSkill.id](https://img.shields.io/badge/ClaudeSkill.id-Skill%20Library-134e4a?style=for-the-badge)](https://claudeskill.id)
+<a href="https://putratalks.vercel.app/"><img alt="PutraTalks" src="https://img.shields.io/badge/PutraTalks-Portfolio-064e3b?style=for-the-badge&logo=vercel&logoColor=white"></a>
+<a href="https://museskill.id"><img alt="MuseSkill.id" src="https://img.shields.io/badge/MuseSkill.id-Skill%20Library-0f766e?style=for-the-badge"></a>
+<a href="https://claudeskill.id"><img alt="ClaudeSkill.id" src="https://img.shields.io/badge/ClaudeSkill.id-Skill%20Library-134e4a?style=for-the-badge"></a>
 
 </div>
 
@@ -58,7 +58,37 @@ blockchain and AI to Indonesian audiences through PutraTalks and BelajarBlockcha
 **31 certifications** · **112 courses** · **107 recorded speakerships** (120++ international events in total) — full lists from [PutraTalks](https://putratalks.vercel.app/), collapsed below so this profile stays compact.
 
 <p align="center">
-![CASF](https://img.shields.io/badge/CASF-SkillFront-0f766e?style=flat-square) ![CIIF](https://img.shields.io/badge/CIIF-SkillFront-0f766e?style=flat-square) ![Cyber Security Foundation](https://img.shields.io/badge/Cyber%20Security%20Foundation-SkillFront-0f766e?style=flat-square) ![FOBE](https://img.shields.io/badge/FOBE-SkillFront-0f766e?style=flat-square) ![QMSA](https://img.shields.io/badge/QMSA-SkillFront-0f766e?style=flat-square) ![ISO/IEC 20000 IT Service Management Associ](https://img.shields.io/badge/ISO/IEC%2020000%20IT%20Service%20Management%20Associ-SkillFront-0f766e?style=flat-square) ![ISA](https://img.shields.io/badge/ISA-SkillFront-0f766e?style=flat-square) ![LFPC](https://img.shields.io/badge/LFPC-SkillFront-0f766e?style=flat-square) ![Remote Work and Virtual Collaboration](https://img.shields.io/badge/Remote%20Work%20and%20Virtual%20Collaboration-SkillFront-0f766e?style=flat-square) ![Scrum Foundation](https://img.shields.io/badge/Scrum%20Foundation-SkillFront-0f766e?style=flat-square) ![CBP](https://img.shields.io/badge/CBP-The%20SecOps%20Group-064e3b?style=flat-square) ![Digital Advertising](https://img.shields.io/badge/Digital%20Advertising-Hubspot%20Academy-ff7a59?style=flat-square) ![Frictionless Sales](https://img.shields.io/badge/Frictionless%20Sales-Hubspot%20Academy-ff7a59?style=flat-square) ![Sales Management](https://img.shields.io/badge/Sales%20Management-Hubspot%20Academy-ff7a59?style=flat-square) ![CAP](https://img.shields.io/badge/CAP-The%20SecOps%20Group-064e3b?style=flat-square) ![Content Marketing](https://img.shields.io/badge/Content%20Marketing-Hubspot%20Academy-ff7a59?style=flat-square) ![Digital Marketing](https://img.shields.io/badge/Digital%20Marketing-Hubspot%20Academy-ff7a59?style=flat-square) ![DMPC](https://img.shields.io/badge/DMPC-Certiprof-2563eb?style=flat-square) ![Email Marketing](https://img.shields.io/badge/Email%20Marketing-Hubspot%20Academy-ff7a59?style=flat-square) ![Inbound Marketing](https://img.shields.io/badge/Inbound%20Marketing-Hubspot%20Academy-ff7a59?style=flat-square) ![Inbound Marketing Optimization](https://img.shields.io/badge/Inbound%20Marketing%20Optimization-Hubspot%20Academy-ff7a59?style=flat-square) ![LSSWBPC](https://img.shields.io/badge/LSSWBPC-Certiprof-2563eb?style=flat-square) ![SEO](https://img.shields.io/badge/SEO-Hubspot%20Academy-ff7a59?style=flat-square) ![SEO II](https://img.shields.io/badge/SEO%20II-Hubspot%20Academy-ff7a59?style=flat-square) ![Sales Enablement](https://img.shields.io/badge/Sales%20Enablement-Hubspot%20Academy-ff7a59?style=flat-square) ![Social Media](https://img.shields.io/badge/Social%20Media-Hubspot%20Academy-ff7a59?style=flat-square) ![BIFPC](https://img.shields.io/badge/BIFPC-Certiprof-2563eb?style=flat-square) ![BMCEPC](https://img.shields.io/badge/BMCEPC-Certiprof-2563eb?style=flat-square) ![CAPC](https://img.shields.io/badge/CAPC-Certiprof-2563eb?style=flat-square) ![CRPO](https://img.shields.io/badge/CRPO-ICTTF-7c3aed?style=flat-square) ![CSCSO](https://img.shields.io/badge/CSCSO-ICTTF-7c3aed?style=flat-square)
+<img alt="CASF" src="https://img.shields.io/badge/CASF-SkillFront-0f766e?style=flat-square">
+<img alt="CIIF" src="https://img.shields.io/badge/CIIF-SkillFront-0f766e?style=flat-square">
+<img alt="Cyber Security Foundation" src="https://img.shields.io/badge/Cyber%20Security%20Foundation-SkillFront-0f766e?style=flat-square">
+<img alt="FOBE" src="https://img.shields.io/badge/FOBE-SkillFront-0f766e?style=flat-square">
+<img alt="QMSA" src="https://img.shields.io/badge/QMSA-SkillFront-0f766e?style=flat-square">
+<img alt="ISO/IEC 20000 ITSMA" src="https://img.shields.io/badge/ISO%2FIEC%2020000%20ITSMA-SkillFront-0f766e?style=flat-square">
+<img alt="ISA" src="https://img.shields.io/badge/ISA-SkillFront-0f766e?style=flat-square">
+<img alt="LFPC" src="https://img.shields.io/badge/LFPC-SkillFront-0f766e?style=flat-square">
+<img alt="Remote Work and Virtual Collaboration" src="https://img.shields.io/badge/Remote%20Work%20and%20Virtual%20Collaboration-SkillFront-0f766e?style=flat-square">
+<img alt="Scrum Foundation" src="https://img.shields.io/badge/Scrum%20Foundation-SkillFront-0f766e?style=flat-square">
+<img alt="CBP" src="https://img.shields.io/badge/CBP-The%20SecOps%20Group-064e3b?style=flat-square">
+<img alt="Digital Advertising" src="https://img.shields.io/badge/Digital%20Advertising-Hubspot%20Academy-ff7a59?style=flat-square">
+<img alt="Frictionless Sales" src="https://img.shields.io/badge/Frictionless%20Sales-Hubspot%20Academy-ff7a59?style=flat-square">
+<img alt="Sales Management" src="https://img.shields.io/badge/Sales%20Management-Hubspot%20Academy-ff7a59?style=flat-square">
+<img alt="CAP" src="https://img.shields.io/badge/CAP-The%20SecOps%20Group-064e3b?style=flat-square">
+<img alt="Content Marketing" src="https://img.shields.io/badge/Content%20Marketing-Hubspot%20Academy-ff7a59?style=flat-square">
+<img alt="Digital Marketing" src="https://img.shields.io/badge/Digital%20Marketing-Hubspot%20Academy-ff7a59?style=flat-square">
+<img alt="DMPC" src="https://img.shields.io/badge/DMPC-Certiprof-2563eb?style=flat-square">
+<img alt="Email Marketing" src="https://img.shields.io/badge/Email%20Marketing-Hubspot%20Academy-ff7a59?style=flat-square">
+<img alt="Inbound Marketing" src="https://img.shields.io/badge/Inbound%20Marketing-Hubspot%20Academy-ff7a59?style=flat-square">
+<img alt="Inbound Marketing Optimization" src="https://img.shields.io/badge/Inbound%20Marketing%20Optimization-Hubspot%20Academy-ff7a59?style=flat-square">
+<img alt="LSSWBPC" src="https://img.shields.io/badge/LSSWBPC-Certiprof-2563eb?style=flat-square">
+<img alt="SEO" src="https://img.shields.io/badge/SEO-Hubspot%20Academy-ff7a59?style=flat-square">
+<img alt="SEO II" src="https://img.shields.io/badge/SEO%20II-Hubspot%20Academy-ff7a59?style=flat-square">
+<img alt="Sales Enablement" src="https://img.shields.io/badge/Sales%20Enablement-Hubspot%20Academy-ff7a59?style=flat-square">
+<img alt="Social Media" src="https://img.shields.io/badge/Social%20Media-Hubspot%20Academy-ff7a59?style=flat-square">
+<img alt="BIFPC" src="https://img.shields.io/badge/BIFPC-Certiprof-2563eb?style=flat-square">
+<img alt="BMCEPC" src="https://img.shields.io/badge/BMCEPC-Certiprof-2563eb?style=flat-square">
+<img alt="CAPC" src="https://img.shields.io/badge/CAPC-Certiprof-2563eb?style=flat-square">
+<img alt="CRPO" src="https://img.shields.io/badge/CRPO-ICTTF-7c3aed?style=flat-square">
+<img alt="CSCSO" src="https://img.shields.io/badge/CSCSO-ICTTF-7c3aed?style=flat-square">
 </p>
 
 <details>
