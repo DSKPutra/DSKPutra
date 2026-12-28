@@ -41,7 +41,7 @@ Beyond my public-sector role, I founded **BelajarBlockchain** and **PutraTalks**
 
 ## GitHub stats
 
-![DSKPutra's GitHub stats](https://github-readme-stats.vercel.app/api?username=DSKPutra&show_icons=true&theme=transparent)
+![DSKPutra's GitHub streak](https://streak-stats.demolab.com/?user=DSKPutra&theme=transparent)
 
 ---
 
