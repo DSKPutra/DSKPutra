@@ -31,76 +31,75 @@ Co-Founder of **XyberXecurity** (cybersecurity) · Speaker at **120+ internation
 
 ---
 
-## About
-
-I work at the intersection of **national cybersecurity, AI security, and blockchain
-education** in Indonesia. By day I serve as a Sandiman Ahli Muda at BSSN's Directorate of
-Cyber Security and Crypto for Industry, working on industrial cyber security maturity.
-Beyond that, I build open tools, contribute defensive security code upstream, and teach
-blockchain and AI to Indonesian audiences through PutraTalks and BelajarBlockchain.
-
-## Roles & Associations
-
-- **BSSN** — Sandiman Ahli Muda, Direktorat Keamanan Siber dan Sandi Industri
-  (National Cyber and Crypto Agency, Indonesia); SNI/Komtek 35-04 editor and
-  LSP quality staff.
-- **KADIN Indonesia** — Wakil Ketua Komite Tetap Keamanan Siber & Infrastruktur
-  Kritis (Vice Chair, Permanent Committee on Cyber Security & Critical
-  Infrastructure), since 2025.
-- **ADIGSI** — Co-Founder & Wakil Sekretaris Jenderal (Deputy Secretary-General),
-  since 2025.
-- **XyberXecurity** — Co-Founder (cybersecurity), since 2024.
-
-## What I work on
-
-- **AI & agent security** — blue-team contributions: detection, audit trails, guardrails,
-  redaction, secure defaults, and fail-closed design for AI agent tooling.
-- **Open source** — contributor to [ARTEX](https://github.com/BaaRai/ARTEX) and security
-  tooling across the Cisco AI Defense, agentic-security, and OT/ICS ecosystems.
-- **Blockchain education** — BelajarBlockchain.com, Block3, Indonesia Blockchain
-  Forum/News, and the Blockchain Founders Club.
-- **Industrial & OT security** — cyber security maturity for industrial estates and
-  critical infrastructure.
-- **Speaking & teaching** — 120+ international events on cybersecurity, blockchain,
-  and AI; courses and certifications catalogued on PutraTalks.
-
 ## Certifications, Courses & Speakership
 
 **31 certifications** · **112 courses** · **107 recorded speakerships** (120++ international events in total) — full lists from [PutraTalks](https://putratalks.vercel.app/), collapsed below so this profile stays compact.
 
+| 📚 Courses Attended | 🏅 Certifications Achieved | 🎤 Speakership |
+|---:|---:|---:|
+| **112** | **31** | **107 recorded · 120++ events** |
+
+#### 🛡️ Cybersecurity · 6
+
 <p align="center">
-<img alt="CASF" src="https://img.shields.io/badge/CASF-SkillFront-0f766e?style=flat-square">
-<img alt="CIIF" src="https://img.shields.io/badge/CIIF-SkillFront-0f766e?style=flat-square">
 <img alt="Cyber Security Foundation" src="https://img.shields.io/badge/Cyber%20Security%20Foundation-SkillFront-0f766e?style=flat-square">
-<img alt="FOBE" src="https://img.shields.io/badge/FOBE-SkillFront-0f766e?style=flat-square">
-<img alt="QMSA" src="https://img.shields.io/badge/QMSA-SkillFront-0f766e?style=flat-square">
-<img alt="ISO/IEC 20000 ITSMA" src="https://img.shields.io/badge/ISO%2FIEC%2020000%20ITSMA-SkillFront-0f766e?style=flat-square">
 <img alt="ISA" src="https://img.shields.io/badge/ISA-SkillFront-0f766e?style=flat-square">
-<img alt="LFPC" src="https://img.shields.io/badge/LFPC-SkillFront-0f766e?style=flat-square">
-<img alt="Remote Work and Virtual Collaboration" src="https://img.shields.io/badge/Remote%20Work%20and%20Virtual%20Collaboration-SkillFront-0f766e?style=flat-square">
-<img alt="Scrum Foundation" src="https://img.shields.io/badge/Scrum%20Foundation-SkillFront-0f766e?style=flat-square">
+<img alt="CAP" src="https://img.shields.io/badge/CAP-The%20SecOps%20Group-064e3b?style=flat-square">
+<img alt="CAPC" src="https://img.shields.io/badge/CAPC-Certiprof-2563eb?style=flat-square">
+<img alt="CRPO" src="https://img.shields.io/badge/CRPO-ICTTF-7c3aed?style=flat-square">
+<img alt="CSCSO" src="https://img.shields.io/badge/CSCSO-ICTTF-7c3aed?style=flat-square">
+</p>
+
+#### ⛓️ Blockchain · 1
+
+<p align="center">
 <img alt="CBP" src="https://img.shields.io/badge/CBP-The%20SecOps%20Group-064e3b?style=flat-square">
+</p>
+
+#### 📈 Marketing, Sales & Revenue · 13
+
+<p align="center">
 <img alt="Digital Advertising" src="https://img.shields.io/badge/Digital%20Advertising-Hubspot%20Academy-ff7a59?style=flat-square">
 <img alt="Frictionless Sales" src="https://img.shields.io/badge/Frictionless%20Sales-Hubspot%20Academy-ff7a59?style=flat-square">
 <img alt="Sales Management" src="https://img.shields.io/badge/Sales%20Management-Hubspot%20Academy-ff7a59?style=flat-square">
-<img alt="CAP" src="https://img.shields.io/badge/CAP-The%20SecOps%20Group-064e3b?style=flat-square">
 <img alt="Content Marketing" src="https://img.shields.io/badge/Content%20Marketing-Hubspot%20Academy-ff7a59?style=flat-square">
 <img alt="Digital Marketing" src="https://img.shields.io/badge/Digital%20Marketing-Hubspot%20Academy-ff7a59?style=flat-square">
 <img alt="DMPC" src="https://img.shields.io/badge/DMPC-Certiprof-2563eb?style=flat-square">
 <img alt="Email Marketing" src="https://img.shields.io/badge/Email%20Marketing-Hubspot%20Academy-ff7a59?style=flat-square">
 <img alt="Inbound Marketing" src="https://img.shields.io/badge/Inbound%20Marketing-Hubspot%20Academy-ff7a59?style=flat-square">
 <img alt="Inbound Marketing Optimization" src="https://img.shields.io/badge/Inbound%20Marketing%20Optimization-Hubspot%20Academy-ff7a59?style=flat-square">
-<img alt="LSSWBPC" src="https://img.shields.io/badge/LSSWBPC-Certiprof-2563eb?style=flat-square">
 <img alt="SEO" src="https://img.shields.io/badge/SEO-Hubspot%20Academy-ff7a59?style=flat-square">
 <img alt="SEO II" src="https://img.shields.io/badge/SEO%20II-Hubspot%20Academy-ff7a59?style=flat-square">
 <img alt="Sales Enablement" src="https://img.shields.io/badge/Sales%20Enablement-Hubspot%20Academy-ff7a59?style=flat-square">
 <img alt="Social Media" src="https://img.shields.io/badge/Social%20Media-Hubspot%20Academy-ff7a59?style=flat-square">
+</p>
+
+#### 🌙 Keuangan & Asuransi Syariah · 1
+
+<p align="center">
+<img alt="CIIF" src="https://img.shields.io/badge/CIIF-SkillFront-0f766e?style=flat-square">
+</p>
+
+#### ⚙️ Bisnis, Mutu & Operasional · 7
+
+<p align="center">
+<img alt="QMSA" src="https://img.shields.io/badge/QMSA-SkillFront-0f766e?style=flat-square">
+<img alt="ISO/IEC 20000 ITSMA" src="https://img.shields.io/badge/ISO%2FIEC%2020000%20ITSMA-SkillFront-0f766e?style=flat-square">
+<img alt="LFPC" src="https://img.shields.io/badge/LFPC-SkillFront-0f766e?style=flat-square">
+<img alt="FOBE" src="https://img.shields.io/badge/FOBE-SkillFront-0f766e?style=flat-square">
 <img alt="BIFPC" src="https://img.shields.io/badge/BIFPC-Certiprof-2563eb?style=flat-square">
 <img alt="BMCEPC" src="https://img.shields.io/badge/BMCEPC-Certiprof-2563eb?style=flat-square">
-<img alt="CAPC" src="https://img.shields.io/badge/CAPC-Certiprof-2563eb?style=flat-square">
-<img alt="CRPO" src="https://img.shields.io/badge/CRPO-ICTTF-7c3aed?style=flat-square">
-<img alt="CSCSO" src="https://img.shields.io/badge/CSCSO-ICTTF-7c3aed?style=flat-square">
+<img alt="LSSWBPC" src="https://img.shields.io/badge/LSSWBPC-Certiprof-2563eb?style=flat-square">
 </p>
+
+#### 🤝 Agile & Kolaborasi · 3
+
+<p align="center">
+<img alt="CASF" src="https://img.shields.io/badge/CASF-SkillFront-0f766e?style=flat-square">
+<img alt="Scrum Foundation" src="https://img.shields.io/badge/Scrum%20Foundation-SkillFront-0f766e?style=flat-square">
+<img alt="Remote Work and Virtual Collaboration" src="https://img.shields.io/badge/Remote%20Work%20and%20Virtual%20Collaboration-SkillFront-0f766e?style=flat-square">
+</p>
+
 
 <details>
 <summary><b>🏅 All 31 certifications</b></summary>
@@ -414,6 +413,39 @@ blockchain and AI to Indonesian audiences through PutraTalks and BelajarBlockcha
 - [Bali Digital Fashion Week 2022 — Blockchain 101](https://correcto.id/beranda/read/58644/hari-kelima-bali-digital-fashion-week-2022-hadirkan-virtual-masterclass-seputar-blockchain) — *Bali Digital Fashion Week* · Blockchain · National
 
 </details>
+
+## About
+
+I work at the intersection of **national cybersecurity, AI security, and blockchain
+education** in Indonesia. By day I serve as a Sandiman Ahli Muda at BSSN's Directorate of
+Cyber Security and Crypto for Industry, working on industrial cyber security maturity.
+Beyond that, I build open tools, contribute defensive security code upstream, and teach
+blockchain and AI to Indonesian audiences through PutraTalks and BelajarBlockchain.
+
+## Roles & Associations
+
+- **BSSN** — Sandiman Ahli Muda, Direktorat Keamanan Siber dan Sandi Industri
+  (National Cyber and Crypto Agency, Indonesia); SNI/Komtek 35-04 editor and
+  LSP quality staff.
+- **KADIN Indonesia** — Wakil Ketua Komite Tetap Keamanan Siber & Infrastruktur
+  Kritis (Vice Chair, Permanent Committee on Cyber Security & Critical
+  Infrastructure), since 2025.
+- **ADIGSI** — Co-Founder & Wakil Sekretaris Jenderal (Deputy Secretary-General),
+  since 2025.
+- **XyberXecurity** — Co-Founder (cybersecurity), since 2024.
+
+## What I work on
+
+- **AI & agent security** — blue-team contributions: detection, audit trails, guardrails,
+  redaction, secure defaults, and fail-closed design for AI agent tooling.
+- **Open source** — contributor to [ARTEX](https://github.com/BaaRai/ARTEX) and security
+  tooling across the Cisco AI Defense, agentic-security, and OT/ICS ecosystems.
+- **Blockchain education** — BelajarBlockchain.com, Block3, Indonesia Blockchain
+  Forum/News, and the Blockchain Founders Club.
+- **Industrial & OT security** — cyber security maturity for industrial estates and
+  critical infrastructure.
+- **Speaking & teaching** — 120+ international events on cybersecurity, blockchain,
+  and AI; courses and certifications catalogued on PutraTalks.
 
 ## Featured work
 
