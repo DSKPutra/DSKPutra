@@ -7,8 +7,10 @@
 **Sandiman Ahli Muda — Direktorat Keamanan Siber dan Sandi Industri, BSSN**
 (National Cyber and Crypto Agency, Indonesia)
 
-Founder of **BelajarBlockchain.com**, **Block3**, **Indonesia Blockchain Forum/News**,
-and **Blockchain Founders Club** · Speaker at **120+ international events**
+Co-Founder of **XyberXecurity** (cybersecurity) · Speaker at **120+ international events**
+
+**Wakil Ketua Komite Tetap Keamanan Siber & Infrastruktur Kritis, KADIN Indonesia** ·
+**Co-Founder & Wakil Sekretaris Jenderal (Wasekjen), ADIGSI**
 
 [![PutraTalks](https://img.shields.io/badge/PutraTalks-Portfolio-064e3b?style=for-the-badge&logo=vercel&logoColor=white)](https://putratalks.vercel.app/)
 [![MuseSkill.id](https://img.shields.io/badge/MuseSkill.id-Skill%20Library-0f766e?style=for-the-badge)](https://museskill.id)
@@ -25,6 +27,18 @@ education** in Indonesia. By day I serve as a Sandiman Ahli Muda at BSSN's Direc
 Cyber Security and Crypto for Industry, working on industrial cyber security maturity.
 Beyond that, I build open tools, contribute defensive security code upstream, and teach
 blockchain and AI to Indonesian audiences through PutraTalks and BelajarBlockchain.
+
+## Roles & Associations
+
+- **BSSN** — Sandiman Ahli Muda, Direktorat Keamanan Siber dan Sandi Industri
+  (National Cyber and Crypto Agency, Indonesia); SNI/Komtek 35-04 editor and
+  LSP quality staff.
+- **KADIN Indonesia** — Wakil Ketua Komite Tetap Keamanan Siber & Infrastruktur
+  Kritis (Vice Chair, Permanent Committee on Cyber Security & Critical
+  Infrastructure), since 2025.
+- **ADIGSI** — Co-Founder & Wakil Sekretaris Jenderal (Deputy Secretary-General),
+  since 2025.
+- **XyberXecurity** — Co-Founder (cybersecurity), since 2024.
 
 ## What I work on
 
