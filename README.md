@@ -17,7 +17,7 @@
 **Sandiman Ahli Muda — Direktorat Keamanan Siber dan Sandi Industri, BSSN**
 (National Cyber and Crypto Agency, Indonesia)
 
-Co-Founder of **XyberXecurity** (cybersecurity) · Speaker at **120+ international events**
+Co-Founder of **XyberXecurity** (cybersecurity) · Speaker at **120++ events**
 
 **Wakil Ketua Komite Tetap Keamanan Siber & Infrastruktur Kritis, KADIN Indonesia** ·
 **Co-Founder & Wakil Sekretaris Jenderal (Wasekjen), ADIGSI**
@@ -33,11 +33,11 @@ Co-Founder of **XyberXecurity** (cybersecurity) · Speaker at **120+ internation
 
 ## Certifications, Courses & Speakership
 
-**31 certifications** · **112 courses** · **107 recorded speakerships** (120++ international events in total) — full lists from [PutraTalks](https://putratalks.vercel.app/), collapsed below so this profile stays compact.
+**31 certifications** · **112 courses** · **120++ speakerships** — full lists from [PutraTalks](https://putratalks.vercel.app/), collapsed below so this profile stays compact. The speakership list below itemizes 107 stages (96 unique from CV + 11 linked stages outside the CV); the remaining stages in his records bring the total to 120++.
 
 | 📚 Courses Attended | 🏅 Certifications Achieved | 🎤 Speakership |
 |---:|---:|---:|
-| **112** | **31** | **107 recorded · 120++ events** |
+| **112** | **31** | **120++ total · 107 itemized** |
 
 #### 🛡️ Cybersecurity · 6
 
@@ -288,7 +288,9 @@ Co-Founder of **XyberXecurity** (cybersecurity) · Speaker at **120+ internation
 </details>
 
 <details>
-<summary><b>🎤 Full speakership list — 107 recorded (2022–2026)</b></summary>
+<summary><b>🎤 Full speakership list — 120++ total, 107 itemized (2022–2026)</b></summary>
+
+> Rechecked 28 Dec 2026 against PutraTalks/CV: 107 stages are itemized below (2026: 15 · 2025: 38 · 2024: 39 · 2023: 14 · 2022: 1). Total speakership across his records is **120++**; the balance is not yet itemized in the CV/PutraTalks list.
 
 **2026 · 15**
 
@@ -444,7 +446,7 @@ blockchain and AI to Indonesian audiences through PutraTalks and BelajarBlockcha
   Forum/News, and the Blockchain Founders Club.
 - **Industrial & OT security** — cyber security maturity for industrial estates and
   critical infrastructure.
-- **Speaking & teaching** — 120+ international events on cybersecurity, blockchain,
+- **Speaking & teaching** — 120++ events on cybersecurity, blockchain,
   and AI; courses and certifications catalogued on PutraTalks.
 
 ## Featured work
