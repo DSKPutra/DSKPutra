@@ -1,5 +1,9 @@
 <div align="center">
 
+<a href="https://putratalks.vercel.app/"><img alt="PutraTalks — Dea Saka Kurnia Putra" src="https://raw.githubusercontent.com/DSKPutra/DSKPutra/main/assets/putratalks-banner.svg" width="100%"></a>
+
+<a href="https://putratalks.vercel.app/"><img alt="PutraTalks logo" src="https://raw.githubusercontent.com/DSKPutra/putratalks/main/assets/logo-p.jpeg" width="140"></a>
+
 # Dea Saka Kurnia Putra
 
 ### AI Security · Cybersecurity · Blockchain
