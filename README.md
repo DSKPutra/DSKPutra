@@ -487,12 +487,13 @@ Indonesia · [PutraTalks](https://putratalks.vercel.app/)
 ### Cybersecurity & AI
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-064e3b?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![AI Security](https://img.shields.io/badge/AI%20Security-0f766e?style=for-the-badge&logo=openai&logoColor=white)
-![Cloud](https://img.shields.io/badge/Cloud%20Intelligence-134e4a?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Closed Intelligence (CLOSEDINT)](https://img.shields.io/badge/Closed%20Intelligence%20%28CLOSEDINT%29-134e4a?style=for-the-badge&logo=keybase&logoColor=white)
 ![OT Security](https://img.shields.io/badge/OT%2FICS%20Security-065f46?style=for-the-badge)
 ![Blockchain](https://img.shields.io/badge/Blockchain-047857?style=for-the-badge&logo=ethereum&logoColor=white)
 ![Sharia Finance](https://img.shields.io/badge/Sharia%20Finance-b45309?style=for-the-badge)
-![SOC](https://img.shields.io/badge/SOC%20%26%20Detection-022c22?style=for-the-badge)
-![GRC](https://img.shields.io/badge/GRC%20ISO%2027001-115e59?style=for-the-badge)
+![Security Operations & Threat Detection](https://img.shields.io/badge/Security%20Operations%20%26%20Threat%20Detection-022c22?style=for-the-badge)
+![Governance Risk Compliance](https://img.shields.io/badge/Governance%20Risk%20Compliance-115e59?style=for-the-badge)
+![Marketing](https://img.shields.io/badge/Marketing-ff7a59?style=for-the-badge&logo=hubspot&logoColor=white)
 
 ### Platforms
 ![Platforms](https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,gcp,azure,github,vercel,cloudflare,postgres,mysql,redis)
