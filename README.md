@@ -1,45 +1,43 @@
 <div align="center">
 
-<a href="https://putratalks.vercel.app/"><img alt="PutraTalks — Dea Saka Kurnia Putra" src="https://raw.githubusercontent.com/DSKPutra/DSKPutra/main/assets/putratalks-banner.svg" width="100%"></a>
+<a href="https://putratalks.vercel.app/"><img alt="Dea Saka Kurnia Putra — AI Security, Cybersecurity, Blockchain" src="https://raw.githubusercontent.com/DSKPutra/DSKPutra/main/assets/hero-futuristic.svg" width="100%"></a>
 
 <p align="center">
-<a href="https://putratalks.vercel.app/"><img alt="PutraTalks logo — personal branding Dea Saka Kurnia Putra" src="https://raw.githubusercontent.com/DSKPutra/putratalks/main/assets/logo-p.jpeg" height="110"></a>
-&nbsp;&nbsp;
-<a href="https://xyberxecurity.vercel.app/"><img alt="XyberXecurity logo — XX by CCI" src="https://raw.githubusercontent.com/DSKPutra/DSKPutra/main/assets/xyberxecurity-logo.svg" width="420"></a>
+<a href="https://putratalks.vercel.app/"><img alt="PutraTalks logo — personal branding Dea Saka Kurnia Putra" src="https://raw.githubusercontent.com/DSKPutra/putratalks/main/assets/logo-p.jpeg" height="72"></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://xyberxecurity.vercel.app/"><img alt="XyberXecurity logo — XX by CCI" src="https://raw.githubusercontent.com/DSKPutra/DSKPutra/main/assets/xyberxecurity-logo.svg" width="330"></a>
 </p>
 
-<p align="center"><b>PutraTalks</b> · personal branding &nbsp;|&nbsp; <b>XyberXecurity</b> · XX by CCI</p>
+<sub><b>PUTRATALKS</b> · PERSONAL BRANDING &nbsp;&nbsp;|&nbsp;&nbsp; <b>XYBERXECURITY</b> · XX BY CCI</sub>
 
-# Dea Saka Kurnia Putra
-
-### AI Security · Cybersecurity · Blockchain
-
-**Sandiman Ahli Muda — Direktorat Keamanan Siber dan Sandi Industri, BSSN**
-(National Cyber and Crypto Agency, Indonesia)
+### Sandiman Ahli Muda — Direktorat Keamanan Siber dan Sandi Industri, BSSN
+<sub>National Cyber and Crypto Agency, Indonesia</sub>
 
 Co-Founder of **XyberXecurity** (cybersecurity) · Speaker at **120++ events**
 
 **Wakil Ketua Komite Tetap Keamanan Siber & Infrastruktur Kritis, KADIN Indonesia** ·
 **Co-Founder & Wakil Sekretaris Jenderal (Wasekjen), ADIGSI**
 
-<a href="https://putratalks.vercel.app/"><img alt="PutraTalks" src="https://img.shields.io/badge/PutraTalks-Portfolio-064e3b?style=for-the-badge&logo=vercel&logoColor=white"></a>
+<a href="https://putratalks.vercel.app/"><img alt="PutraTalks" src="https://img.shields.io/badge/PutraTalks-Portfolio-022c22?style=for-the-badge&logo=vercel&logoColor=facc15"></a>
 <a href="https://xyberxecurity.vercel.app/"><img alt="XyberXecurity — XX by CCI" src="https://img.shields.io/badge/XyberXecurity-XX%20by%20CCI-022c22?style=for-the-badge&labelColor=064e3b&color=facc15"></a>
-<a href="https://museskill-id.vercel.app/"><img alt="MuseSkill.id" src="https://img.shields.io/badge/MuseSkill.id-Skill%20Library-0f766e?style=for-the-badge"></a>
-<a href="https://claudeskill-id.vercel.app/"><img alt="ClaudeSkill.id" src="https://img.shields.io/badge/ClaudeSkill.id-Skill%20Library-134e4a?style=for-the-badge"></a>
+<a href="https://museskill-id.vercel.app/"><img alt="MuseSkill.id" src="https://img.shields.io/badge/MuseSkill.id-Skill%20Library-022c22?style=for-the-badge&logoColor=white"></a>
+<a href="https://claudeskill-id.vercel.app/"><img alt="ClaudeSkill.id" src="https://img.shields.io/badge/ClaudeSkill.id-Skill%20Library-022c22?style=for-the-badge&logoColor=white"></a>
 
 </div>
 
 ---
 
-## Certifications, Courses & Speakership
+## `01` · Credentials
+
+<sub>CERTIFICATIONS — COURSES — SPEAKERSHIP</sub>
 
 **31 certifications** · **112 courses** · **120++ speakerships** — full lists from [PutraTalks](https://putratalks.vercel.app/), collapsed below so this profile stays compact. The speakership list below itemizes 107 stages (96 unique from CV + 11 linked stages outside the CV); the remaining stages in his records bring the total to 120++.
 
-| 📚 Courses Attended | 🏅 Certifications Achieved | 🎤 Speakership |
+| `COURSES` | `CERTIFICATIONS` | `SPEAKERSHIP` |
 |---:|---:|---:|
 | **112** | **31** | **120++ total · 107 itemized** |
 
-#### 🛡️ Cybersecurity · 6
+#### Cybersecurity · 6
 
 <p align="center">
 <img alt="Cyber Security Foundation" src="https://img.shields.io/badge/Cyber%20Security%20Foundation-SkillFront-0f766e?style=flat-square">
@@ -50,13 +48,13 @@ Co-Founder of **XyberXecurity** (cybersecurity) · Speaker at **120++ events**
 <img alt="CSCSO" src="https://img.shields.io/badge/CSCSO-ICTTF-7c3aed?style=flat-square">
 </p>
 
-#### ⛓️ Blockchain · 1
+#### Blockchain · 1
 
 <p align="center">
 <img alt="CBP" src="https://img.shields.io/badge/CBP-The%20SecOps%20Group-064e3b?style=flat-square">
 </p>
 
-#### 📈 Marketing, Sales & Revenue · 13
+#### Marketing, Sales & Revenue · 13
 
 <p align="center">
 <img alt="Digital Advertising" src="https://img.shields.io/badge/Digital%20Advertising-Hubspot%20Academy-ff7a59?style=flat-square">
@@ -74,13 +72,13 @@ Co-Founder of **XyberXecurity** (cybersecurity) · Speaker at **120++ events**
 <img alt="Social Media" src="https://img.shields.io/badge/Social%20Media-Hubspot%20Academy-ff7a59?style=flat-square">
 </p>
 
-#### 🌙 Keuangan & Asuransi Syariah · 1
+#### Keuangan & Asuransi Syariah · 1
 
 <p align="center">
 <img alt="CIIF" src="https://img.shields.io/badge/CIIF-SkillFront-0f766e?style=flat-square">
 </p>
 
-#### ⚙️ Bisnis, Mutu & Operasional · 7
+#### Bisnis, Mutu & Operasional · 7
 
 <p align="center">
 <img alt="QMSA" src="https://img.shields.io/badge/QMSA-SkillFront-0f766e?style=flat-square">
@@ -92,7 +90,7 @@ Co-Founder of **XyberXecurity** (cybersecurity) · Speaker at **120++ events**
 <img alt="LSSWBPC" src="https://img.shields.io/badge/LSSWBPC-Certiprof-2563eb?style=flat-square">
 </p>
 
-#### 🤝 Agile & Kolaborasi · 3
+#### Agile & Kolaborasi · 3
 
 <p align="center">
 <img alt="CASF" src="https://img.shields.io/badge/CASF-SkillFront-0f766e?style=flat-square">
@@ -102,7 +100,7 @@ Co-Founder of **XyberXecurity** (cybersecurity) · Speaker at **120++ events**
 
 
 <details>
-<summary><b>🏅 All 31 certifications</b></summary>
+<summary><b>All 31 certifications</b></summary>
 
 **2025 · 2**
 
@@ -153,7 +151,7 @@ Co-Founder of **XyberXecurity** (cybersecurity) · Speaker at **120++ events**
 </details>
 
 <details>
-<summary><b>📚 All 112 courses attended</b></summary>
+<summary><b>All 112 courses attended</b></summary>
 
 **2026 · 1**
 
@@ -288,7 +286,7 @@ Co-Founder of **XyberXecurity** (cybersecurity) · Speaker at **120++ events**
 </details>
 
 <details>
-<summary><b>🎤 Full speakership list — 120++ total, 107 itemized (2022–2026)</b></summary>
+<summary><b>Full speakership list — 120++ total, 107 itemized (2022–2026)</b></summary>
 
 > Rechecked 28 Dec 2026 against PutraTalks/CV: 107 stages are itemized below (2026: 15 · 2025: 38 · 2024: 39 · 2023: 14 · 2022: 1). Total speakership across his records is **120++**; the balance is not yet itemized in the CV/PutraTalks list.
 
@@ -416,7 +414,11 @@ Co-Founder of **XyberXecurity** (cybersecurity) · Speaker at **120++ events**
 
 </details>
 
-## About
+---
+
+## `02` · Profile
+
+<sub>ABOUT</sub>
 
 I work at the intersection of **national cybersecurity, AI security, and blockchain
 education** in Indonesia. By day I serve as a Sandiman Ahli Muda at BSSN's Directorate of
@@ -424,7 +426,7 @@ Cyber Security and Crypto for Industry, working on industrial cyber security mat
 Beyond that, I build open tools, contribute defensive security code upstream, and teach
 blockchain and AI to Indonesian audiences through PutraTalks and BelajarBlockchain.
 
-## Roles & Associations
+### Roles & Associations
 
 - **BSSN** — Sandiman Ahli Muda, Direktorat Keamanan Siber dan Sandi Industri
   (National Cyber and Crypto Agency, Indonesia); SNI/Komtek 35-04 editor and
@@ -436,7 +438,7 @@ blockchain and AI to Indonesian audiences through PutraTalks and BelajarBlockcha
   since 2025.
 - **XyberXecurity** — Co-Founder (cybersecurity), since 2024.
 
-## What I work on
+### Focus areas
 
 - **AI & agent security** — blue-team contributions: detection, audit trails, guardrails,
   redaction, secure defaults, and fail-closed design for AI agent tooling.
@@ -449,7 +451,11 @@ blockchain and AI to Indonesian audiences through PutraTalks and BelajarBlockcha
 - **Speaking & teaching** — 120++ events on cybersecurity, blockchain,
   and AI; courses and certifications catalogued on PutraTalks.
 
-## Featured work
+---
+
+## `03` · Featured work
+
+<sub>SELECTED PROJECTS</sub>
 
 | Project | What it is |
 |---|---|
@@ -459,7 +465,34 @@ blockchain and AI to Indonesian audiences through PutraTalks and BelajarBlockcha
 | [ARTEX contributions](https://github.com/BaaRai/ARTEX/pulls?q=is%3Apr+author%3ADSKPutra) | Defensive AI-security pull requests upstream |
 | BelajarBlockchain.com | Blockchain education for Indonesia |
 
-## GitHub
+---
+
+## `04` · Skills & tools
+
+<sub>STACK</sub>
+
+### Programming Languages
+![Skills](https://skillicons.dev/icons?i=py,js,ts,go,solidity,rust,java,php,html,css,bash,sql)
+
+### Cybersecurity, AI & beyond
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-064e3b?style=for-the-badge&logo=kalilinux&logoColor=white)
+![AI Security](https://img.shields.io/badge/AI%20Security-0f766e?style=for-the-badge&logo=openai&logoColor=white)
+![Closed Intelligence (CLOSEDINT)](https://img.shields.io/badge/Closed%20Intelligence%20%28CLOSEDINT%29-134e4a?style=for-the-badge&logo=keybase&logoColor=white)
+![OT Security](https://img.shields.io/badge/OT%2FICS%20Security-065f46?style=for-the-badge)
+![Blockchain](https://img.shields.io/badge/Blockchain-047857?style=for-the-badge&logo=ethereum&logoColor=white)
+![Sharia Finance](https://img.shields.io/badge/Sharia%20Finance-b45309?style=for-the-badge)
+![Security Operations & Threat Detection](https://img.shields.io/badge/Security%20Operations%20%26%20Threat%20Detection-022c22?style=for-the-badge)
+![Governance Risk Compliance](https://img.shields.io/badge/Governance%20Risk%20Compliance-115e59?style=for-the-badge)
+![Marketing](https://img.shields.io/badge/Marketing-ff7a59?style=for-the-badge&logo=hubspot&logoColor=white)
+
+### Platforms
+![Platforms](https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,gcp,azure,github,vercel,cloudflare,postgres,mysql,redis)
+
+---
+
+## `05` · GitHub activity
+
+<sub>LIVE SIGNAL</sub>
 
 <p align="center">
 <img alt="DSKPutra GitHub streak stats" src="https://streak-stats.demolab.com/?user=DSKPutra&theme=dark&hide_border=true">
@@ -473,27 +506,8 @@ blockchain and AI to Indonesian audiences through PutraTalks and BelajarBlockcha
 
 <div align="center">
 
-*Defensive security, evidence over claims — bukti, bukan klaim.*
+<sub>DEFENSIVE SECURITY · EVIDENCE OVER CLAIMS — BUKTI, BUKAN KLAIM</sub>
 
-Indonesia · [PutraTalks](https://putratalks.vercel.app/)
+Indonesia · [PutraTalks](https://putratalks.vercel.app/) · [XyberXecurity](https://xyberxecurity.vercel.app/)
 
 </div>
-
-## Skills & Tools
-
-### Programming Languages
-![Skills](https://skillicons.dev/icons?i=py,js,ts,go,solidity,rust,java,php,html,css,bash,sql)
-
-### Cybersecurity & AI
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-064e3b?style=for-the-badge&logo=kalilinux&logoColor=white)
-![AI Security](https://img.shields.io/badge/AI%20Security-0f766e?style=for-the-badge&logo=openai&logoColor=white)
-![Closed Intelligence (CLOSEDINT)](https://img.shields.io/badge/Closed%20Intelligence%20%28CLOSEDINT%29-134e4a?style=for-the-badge&logo=keybase&logoColor=white)
-![OT Security](https://img.shields.io/badge/OT%2FICS%20Security-065f46?style=for-the-badge)
-![Blockchain](https://img.shields.io/badge/Blockchain-047857?style=for-the-badge&logo=ethereum&logoColor=white)
-![Sharia Finance](https://img.shields.io/badge/Sharia%20Finance-b45309?style=for-the-badge)
-![Security Operations & Threat Detection](https://img.shields.io/badge/Security%20Operations%20%26%20Threat%20Detection-022c22?style=for-the-badge)
-![Governance Risk Compliance](https://img.shields.io/badge/Governance%20Risk%20Compliance-115e59?style=for-the-badge)
-![Marketing](https://img.shields.io/badge/Marketing-ff7a59?style=for-the-badge&logo=hubspot&logoColor=white)
-
-### Platforms
-![Platforms](https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,gcp,azure,github,vercel,cloudflare,postgres,mysql,redis)
